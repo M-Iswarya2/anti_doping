@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Background Image with Button</title>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+    }
+    .background {
+      background-image: url("{{ url_for('static', filename='images/firstbck.jpg') }}"); /* Replace with your image URL */
+      background-size: cover;
+      background-position: center;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+    }
+    .enter-btn {
+      background-color: transparent;
+      color: rgb(80, 14, 74);
+      border: none;
+      padding: 15px 32px;
+      text-align: center;
+      font-size: 36px;
+      cursor: pointer;
+      border-radius: 5px;
+      margin-bottom: 20px;
+    }
+    .enter-btn:hover {
+      background-color: transparent;
+    }
+  </style>
+</head>
+<body>
+  <div class="background">
+    <button class="enter-btn"><p><a href="start.html">ENTER</a></p></button>
+  </div>
+</body>
+</html>

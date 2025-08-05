@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard UI</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: url("{{ url_for('static', filename='images/bckgrnd3.jpg') }}") no-repeat center center fixed;
+            background-size: cover;
+            color: white;
+        }
+
+        .sidebar {
+            width: 250px;
+            height: 100vh;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: fixed;
+        }
+
+        .sidebar .menu {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .sidebar a {
+            text-decoration: none;
+        }
+
+        .sidebar button {
+            background: none;
+            border: none;
+            color: #ffb3ff;
+            margin: 10px 0;
+            text-align: left;
+            font-size: 16px;
+            cursor: pointer;
+            padding: 10px;
+            border-radius: 5px;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .sidebar button:hover {
+            color: #ffffff;
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .profile {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .profile button {
+            background: none;
+            border: none;
+            color: #ffe600;
+            font-size: 20px;
+            cursor: pointer;
+            padding: 0;
+        }
+
+        .main {
+            margin-left: 270px;
+            padding: 20px;
+            position: relative;
+            height: 100vh;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header h1 {
+            font-size: 36px;
+        }
+
+        .gear {
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        .friends-chat {
+            background: none;
+            border: none;
+            color: #ffb3ff;
+            text-align: left;
+            font-size: 16px;
+            cursor: pointer;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .friends-chat:hover {
+            color: #ffffff;
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .play-button {
+            width: 100px;
+            height: 100px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 3px solid #ffb3ff;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 20px;
+            color: #ffb3ff;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: background 0.3s, color 0.3s;
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+        }
+
+        .play-button:hover {
+            background: rgba(255, 255, 255, 0.2);
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <div>
+            <div class="profile">
+                <button>Profile</button>
+                <span>⭐ 200</span>
+            </div>
+            <div class="menu">
+                <a href="view.html"><button>Home</button></a>
+                <a href="studyvids.html"><button>Study Videos</button></a>
+                <a href="quizzes.html"><button>Quizzes</button></a>
+                <a href="leaderboard.html"><button>Leaderboard</button></a>
+                <a href="feedback.html"><button>Feedback</button></a>
+            </div>
+        </div>
+        <a href="friendschat.html"><button class="friends-chat">Detection!</button></a>
+    </div>
+
+    <div class="main">
+        <div class="header">
+            <h1>WELCOME BUDDY</h1>
+            <div class="gear">⚙️</div>
+        </div>
+        <button class="play-button">Play</button>
+    </div>
+</body>
+</html>
